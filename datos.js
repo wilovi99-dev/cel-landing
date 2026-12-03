@@ -10,7 +10,7 @@ window.CEL_DATOS = {
 
   // URL del script de Google que guarda la cotización en tu Sheet y te la manda por correo.
   // Mientras esté vacío, las cotizaciones llegan por WhatsApp.
-  envioURL: '',
+  envioURL: 'https://script.google.com/macros/s/AKfycbzxbYKMB6llOjEdMqUXz348bwIgzm7zHvJlmbesA_toqpwhRole5QR3w8BKoBI7kACC/exec',
 
   whatsapp: '56961148561',
 
