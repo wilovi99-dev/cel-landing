@@ -1,0 +1,124 @@
+/* ═══ CEL · COTIZADOR ═══ */
+
+/* ── Sección de planes ── */
+.planes-section{background:var(--cream);}
+.planes-tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:28px;scrollbar-width:none;}
+.planes-tabs::-webkit-scrollbar{display:none;}
+.planes-tab{flex:0 0 auto;border:1.5px solid rgba(13,13,13,.15);background:var(--white);color:var(--black);
+  font:600 14px 'Inter',sans-serif;padding:10px 18px;border-radius:50px;cursor:pointer;transition:all .2s;}
+.planes-tab[aria-selected="true"]{background:var(--black);border-color:var(--black);color:var(--white);}
+.planes-nota{font-size:13px;color:var(--gray);margin:-12px 0 24px;max-width:640px;line-height:1.6;}
+.planes-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px;}
+.plan-card{background:var(--white);border-radius:16px;padding:24px;display:flex;flex-direction:column;
+  border:1.5px solid rgba(0,0,0,.06);box-shadow:0 2px 12px rgba(0,0,0,.05);position:relative;}
+.plan-card.destacado{border-color:var(--teal);box-shadow:0 8px 28px rgba(61,189,184,.18);}
+.plan-flag{position:absolute;top:-11px;left:20px;background:var(--teal);color:var(--white);
+  font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;padding:4px 12px;border-radius:50px;}
+.plan-etiqueta{font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--teal);margin-bottom:6px;}
+.plan-card h3{font-family:'Playfair Display',serif;font-size:24px;line-height:1.2;margin-bottom:8px;}
+.plan-desc{font-size:14px;color:var(--gray);line-height:1.6;margin-bottom:16px;}
+.plan-incluye{list-style:none;margin:0 0 14px;padding:0;}
+.plan-incluye li{font-size:13.5px;line-height:1.5;padding:5px 0 5px 24px;position:relative;border-top:1px solid rgba(0,0,0,.05);}
+.plan-incluye li::before{content:'';position:absolute;left:2px;top:11px;width:10px;height:6px;
+  border-left:2px solid var(--teal);border-bottom:2px solid var(--teal);transform:rotate(-45deg);}
+.plan-regalos{background:#E8F7F6;border-radius:10px;padding:10px 12px;font-size:13px;line-height:1.5;margin-bottom:18px;color:#0f5f5b;}
+.plan-regalos b{font-weight:700;}
+.plan-precio{margin-top:auto;padding-top:14px;border-top:1px solid rgba(0,0,0,.08);margin-bottom:14px;}
+
+/* ── Precio (planes y tarjetas) ── */
+.precio-desde{display:block;font-size:11px;color:var(--gray);text-transform:uppercase;letter-spacing:1px;font-weight:600;}
+.precio-monto{font-size:26px;font-weight:700;letter-spacing:-.5px;color:var(--black);}
+.precio-unidad{font-size:13px;color:var(--gray);margin-left:4px;}
+.precio-clp{display:block;font-size:12px;color:var(--teal-dark);margin-top:2px;}
+.card-precio{margin:-4px 0 12px;}
+.card-precio .precio-monto{font-size:20px;}
+
+/* ── Botones agregar ── */
+.btn-agregar{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;border:none;cursor:pointer;
+  background:var(--black);color:var(--white);font:600 14px 'Inter',sans-serif;padding:13px;border-radius:10px;transition:background .2s;}
+.btn-agregar:hover{background:var(--teal-dark);}
+.btn-agregar.en-viaje{background:var(--teal);}
+.btn-consultar{display:block;text-align:center;border:1.5px solid var(--black);color:var(--black);
+  font:600 13px 'Inter',sans-serif;padding:11px;border-radius:10px;text-decoration:none;}
+
+/* ── Barra "Mi viaje" ── */
+.viaje-barra{position:fixed;left:12px;right:12px;bottom:12px;z-index:1000;display:none;align-items:center;gap:12px;
+  background:var(--black);color:var(--white);border-radius:16px;padding:12px 12px 12px 18px;
+  box-shadow:0 10px 30px rgba(0,0,0,.3);max-width:560px;margin:0 auto;}
+.viaje-barra.visible{display:flex;}
+.viaje-barra-info{flex:1;min-width:0;}
+.viaje-barra-info b{display:block;font-size:14px;}
+.viaje-barra-info span{font-size:12px;color:rgba(255,255,255,.65);}
+.viaje-barra button{border:none;background:var(--teal);color:var(--white);font:700 14px 'Inter',sans-serif;
+  padding:12px 18px;border-radius:10px;cursor:pointer;white-space:nowrap;}
+body.con-viaje .wa-float{bottom:96px;}
+
+/* ── Panel ── */
+.viaje-fondo{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:1100;opacity:0;pointer-events:none;transition:opacity .25s;}
+.viaje-fondo.abierto{opacity:1;pointer-events:auto;}
+.viaje-panel{position:fixed;top:0;right:0;bottom:0;width:100%;max-width:480px;background:var(--white);z-index:1200;
+  transform:translateX(100%);transition:transform .3s ease;display:flex;flex-direction:column;}
+.viaje-panel.abierto{transform:none;}
+.vp-head{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid rgba(0,0,0,.08);}
+.vp-head h2{font-family:'Playfair Display',serif;font-size:22px;}
+.vp-cerrar{border:none;background:var(--gray-light);width:36px;height:36px;border-radius:50%;font-size:20px;cursor:pointer;line-height:1;}
+.vp-body{flex:1;overflow-y:auto;padding:4px 20px 24px;-webkit-overflow-scrolling:touch;}
+.vp-sec{padding:18px 0;border-bottom:1px solid rgba(0,0,0,.06);}
+.vp-sec h3{font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--gray);margin-bottom:12px;}
+.vp-item{display:flex;align-items:flex-start;gap:10px;padding:8px 0;}
+.vp-item-info{flex:1;min-width:0;}
+.vp-item-info b{display:block;font-size:14.5px;}
+.vp-item-info span{font-size:12.5px;color:var(--gray);}
+.vp-item-monto{font-size:14px;font-weight:600;white-space:nowrap;}
+.vp-quitar{border:none;background:none;color:var(--gray);font-size:18px;cursor:pointer;padding:0 2px;line-height:1;}
+.vp-vacio{font-size:14px;color:var(--gray);padding:6px 0;}
+.vp-fila{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+.vp-campo{display:flex;flex-direction:column;gap:6px;margin-bottom:12px;}
+.vp-campo label{font-size:13px;font-weight:600;}
+.vp-campo input,.vp-campo textarea{font:15px 'Inter',sans-serif;padding:11px 12px;border:1.5px solid rgba(0,0,0,.15);
+  border-radius:10px;background:var(--white);color:var(--black);width:100%;}
+.vp-campo input:focus,.vp-campo textarea:focus{outline:none;border-color:var(--teal);}
+.vp-campo textarea{min-height:70px;resize:vertical;}
+.vp-campo.error input{border-color:#C0285A;}
+.vp-stepper{display:flex;align-items:center;border:1.5px solid rgba(0,0,0,.15);border-radius:10px;overflow:hidden;}
+.vp-stepper button{border:none;background:var(--gray-light);width:42px;height:44px;font-size:20px;cursor:pointer;}
+.vp-stepper span{flex:1;text-align:center;font-weight:700;font-size:16px;}
+.vp-extras summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--teal-dark);list-style:none;}
+.vp-extras summary::-webkit-details-marker{display:none;}
+.vp-extra{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid rgba(0,0,0,.05);}
+.vp-extra:first-of-type{margin-top:10px;}
+.vp-extra-info{flex:1;min-width:0;}
+.vp-extra-info b{display:block;font-size:13.5px;font-weight:600;}
+.vp-extra-info span{font-size:12px;color:var(--gray);}
+.vp-extra button{border:1.5px solid var(--teal);background:var(--white);color:var(--teal-dark);font:700 13px 'Inter',sans-serif;
+  padding:7px 12px;border-radius:8px;cursor:pointer;white-space:nowrap;}
+.vp-extra button.en-viaje{background:var(--teal);color:var(--white);}
+.vp-total{background:var(--cream);border-radius:14px;padding:16px;margin:18px 0 6px;}
+.vp-total-linea{display:flex;justify-content:space-between;align-items:baseline;}
+.vp-total-linea span{font-size:14px;font-weight:600;}
+.vp-total-linea b{font-size:26px;letter-spacing:-.5px;}
+.vp-total-clp{text-align:right;font-size:13px;color:var(--teal-dark);margin-top:2px;}
+.vp-notas{list-style:none;padding:0;margin:12px 0 0;}
+.vp-notas li{font-size:12.5px;color:#4b5563;line-height:1.5;padding:4px 0 4px 18px;position:relative;}
+.vp-notas li::before{content:'•';position:absolute;left:4px;color:var(--teal);}
+.vp-notas li.alerta{color:#9a2149;}
+.vp-notas li.alerta::before{color:#C0285A;}
+.vp-foot{padding:14px 20px calc(14px + env(safe-area-inset-bottom));border-top:1px solid rgba(0,0,0,.08);background:var(--white);}
+.vp-enviar{width:100%;border:none;background:var(--teal);color:var(--white);font:700 16px 'Inter',sans-serif;
+  padding:15px;border-radius:12px;cursor:pointer;}
+.vp-enviar:disabled{opacity:.5;cursor:default;}
+.vp-legal{font-size:11.5px;color:var(--gray);text-align:center;margin-top:8px;line-height:1.5;}
+.vp-legal a{color:var(--teal-dark);}
+.vp-ok{text-align:center;padding:40px 8px;}
+.vp-ok-icono{width:64px;height:64px;border-radius:50%;background:#E8F7F6;color:var(--teal-dark);font-size:32px;
+  display:flex;align-items:center;justify-content:center;margin:0 auto 18px;}
+.vp-ok h3{font-family:'Playfair Display',serif;font-size:24px;margin-bottom:10px;}
+.vp-ok p{font-size:15px;color:var(--gray);line-height:1.6;margin-bottom:22px;}
+.vp-ok a{display:inline-flex;gap:8px;align-items:center;background:#25D366;color:var(--white);text-decoration:none;
+  font-weight:700;padding:14px 22px;border-radius:12px;}
+body.panel-abierto{overflow:hidden;}
+
+@media(max-width:768px){
+  .plan-card{padding:20px;}
+  .vp-fila{grid-template-columns:1fr 1fr;}
+}
