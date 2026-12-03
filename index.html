@@ -4,7 +4,7 @@
   <meta charset="UTF-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Tours en Cartagena para Chilenos | CEL — Cartagena Experience Lab</title>
-  <meta name="description" content="La única agencia especializada en viajeros chilenos. Tours en las Islas del Rosario, atardeceres y city tours. Precios en CLP, respuesta en 24h."/>
+  <meta name="description" content="Tours y planes en Cartagena pensados para viajeros chilenos: Islas del Rosario, Tierra Bomba, atardeceres y city tours. Precios claros en COP con referencia en CLP."/>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
@@ -102,43 +102,6 @@
     .trust-item svg{width:18px;height:18px;fill:var(--teal);flex-shrink:0;}
 
     /* ── DESCUENTO BANNER ── */
-    .discount-banner{
-      background:linear-gradient(135deg,#0f4c47 0%,var(--teal) 50%,#0f4c47 100%);
-      padding:48px 40px;text-align:center;position:relative;overflow:hidden;
-    }
-    .discount-banner::before{
-      content:'';position:absolute;top:-60px;left:-60px;
-      width:220px;height:220px;border-radius:50%;
-      background:rgba(255,255,255,0.05);
-    }
-    .discount-banner::after{
-      content:'';position:absolute;bottom:-80px;right:-40px;
-      width:280px;height:280px;border-radius:50%;
-      background:rgba(255,255,255,0.05);
-    }
-    .discount-tag{
-      display:inline-block;background:var(--gold);color:var(--black);
-      font-size:11px;font-weight:800;letter-spacing:2px;text-transform:uppercase;
-      padding:5px 16px;border-radius:50px;margin-bottom:14px;
-    }
-    .discount-banner h2{
-      font-family:'Playfair Display',serif;
-      font-size:clamp(24px,4vw,42px);color:var(--white);margin-bottom:10px;
-    }
-    .discount-banner p{color:rgba(255,255,255,0.85);font-size:15px;margin-bottom:28px;}
-    .discount-form{
-      display:flex;gap:12px;justify-content:center;flex-wrap:wrap;max-width:600px;margin:0 auto;
-    }
-    .discount-input{
-      flex:1;min-width:200px;padding:14px 20px;border-radius:50px;border:none;
-      font-size:14px;font-family:'Inter',sans-serif;outline:none;
-    }
-    .discount-btn{
-      background:var(--gold);color:var(--black);padding:14px 28px;
-      border-radius:50px;border:none;font-size:14px;font-weight:800;
-      cursor:pointer;white-space:nowrap;transition:opacity .2s;
-    }
-    .discount-btn:hover{opacity:.9;}
 
     /* ── SECTION COMMONS ── */
     .section-wrap{padding:72px 40px;max-width:1280px;margin:0 auto;}
@@ -273,7 +236,6 @@
       .nav-center{display:none;}
       .hero{padding:110px 20px 80px;}
       .trust-bar{gap:20px;padding:16px 20px;}
-      .discount-banner{padding:40px 20px;}
       .section-wrap{padding:56px 20px;}
       .como{padding:60px 20px;}
       .cta-final{padding:60px 20px;}
@@ -389,6 +351,16 @@
     }
 
   </style>
+
+  <!-- ═══ MEDICIÓN ═══ Pega aquí los IDs; si quedan vacíos no se carga nada -->
+  <script>
+    window.CEL_TRACKING = {
+      ga4: '',        // Google Analytics 4, ej: G-XXXXXXX
+      metaPixel: '',  // Píxel de Meta, ej: 1234567890
+      tiktokPixel: '' // Píxel de TikTok, ej: CXXXXXXXXXX
+    };
+  </script>
+  <script src="medicion.js" defer></script>
 </head>
 <body>
 
@@ -419,7 +391,7 @@
 <section class="hero">
   <div class="hero-tag">🇨🇱 Especialistas en viajeros chilenos</div>
   <h1>Tu viaje a Cartagena<br/><em>sin improvisar.</em></h1>
-  <p class="hero-sub">La única agencia especializada en viajeros chilenos. Precios en CLP, itinerario a tu medida y nosotros resolvemos todo — tú solo disfrutas.</p>
+  <p class="hero-sub">Experiencias pensadas para viajeros chilenos. Precios claros, itinerario a tu medida y nosotros resolvemos todo: tú solo disfrutas.</p>
   <div class="hero-btns">
     <a href="https://docs.google.com/forms/d/e/1FAIpQLSd1Aj3eDeKkUrJRQvnBF7oYNsBfOj_fAtesArcWhcIye4L00A/viewform" target="_blank" class="btn-primary">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.278 7.044L.786 23.214l4.368-1.143C6.923 23.319 9.388 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.394 0-4.636-.72-6.507-1.963l-.466-.277-2.593.679.693-2.527-.303-.492C1.639 15.9 1 14.024 1 12 1 5.925 5.925 1 12 1s11 4.925 11 11-4.925 11-11 11z"/></svg>
@@ -442,7 +414,7 @@
   </div>
   <div class="trust-item">
     <svg viewBox="0 0 24 24"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zm4.24 16L12 15.45 7.77 18l1.12-4.81-3.73-3.23 4.92-.42L12 5l1.92 4.53 4.92.42-3.73 3.23L16.23 18z"/></svg>
-    <span>Precios en CLP sin sorpresas</span>
+    <span>Precios en COP con referencia en CLP</span>
   </div>
   <div class="trust-item">
     <svg viewBox="0 0 24 24"><path d="M20 2H4c-1.1 0-2 .9-2 2v18l4-4h14c1.1 0 2-.9 2-2V4c0-1.1-.9-2-2-2z"/></svg>
@@ -455,17 +427,6 @@
 </div>
 
 
-<!-- ═══ BANNER DESCUENTO ═══ -->
-<div class="discount-banner">
-  <div class="discount-tag">🎁 Exclusivo para clientes CEL</div>
-  <h2>Reserva con CEL y accede a<br/>beneficios en comercios aliados</h2>
-  <p>Restaurantes, tiendas y experiencias exclusivas de Cartagena te dan beneficios especiales por ser cliente CEL. Déjanos tus datos y te contamos todos los beneficios de la red.</p>
-  <div class="discount-form">
-    <input class="discount-input" type="text" placeholder="Tu nombre" id="d-nombre"/>
-    <input class="discount-input" type="tel" placeholder="WhatsApp (+56 9...)" id="d-wa"/>
-    <button class="discount-btn" onclick="abrirFormDescuento()">Quiero conocer mis beneficios →</button>
-  </div>
-</div>
 
 
 
@@ -499,45 +460,7 @@
   </div>
 </div>
 
-<!-- ═══ PRUEBA SOCIAL — TESTIMONIOS ═══ -->
-<div class="testimonios-section">
-  <div class="testimonios-inner">
-    <p class="section-label">Lo que dicen nuestros viajeros</p>
-    <h2 class="section-title">Chilenos que ya vivieron<br/>Cartagena con CEL</h2>
-    <!-- ACTUALIZAR: reemplazar número con cantidad real de clientes atendidos -->
-    <div class="t-counter">+[NÚMERO] viajeros chilenos ya confiaron en CEL</div>
-    <div class="testimonios-grid">
-
-      <div class="testimonio-card">
-        <div class="t-stars">⭐⭐⭐⭐⭐</div>
-        <p class="t-texto">"Llegué con algo de incertidumbre porque en viajes anteriores todo había sido un caos: aeropuerto, hotel, improvisar sobre la marcha. Esta vez mi novio contrató CEL y fue diferente desde el primer momento. Nos enviaron el itinerario completo antes de salir, todo organizado, con notas de qué llevar a cada lugar. Llegamos a Cartagena y alguien nos estaba esperando. El día de playa en las islas lo reservaron en un velero privado — no la embarcación llena de turistas — y cuando llegamos había frutas y música. Se notaba que les habían contado que era nuestro aniversario. Volví a Santiago sintiéndome la persona más especial del mundo. Lo recomiendo con los ojos cerrados."</p>
-        <div class="t-autor">
-          <strong>Valentina Herrera</strong>
-          <span>Santiago · Viaje en pareja · Aniversario</span>
-        </div>
-      </div>
-
-      <div class="testimonio-card">
-        <div class="t-stars">⭐⭐⭐⭐⭐</div>
-        <p class="t-texto">"Éramos cuatro amigos que queríamos conocer Cartagena en serio, no el típico viaje de agencia con bus y guía con micrófono. Le escribimos a CEL por Instagram y de inmediato nos respondieron, nos preguntaron todo: qué queríamos hacer, cuánto queríamos gastar, si nos gustaba la playa de día y salir de noche. Armaron algo que calzó perfecto. Fuimos a los mejores lugares, nos recomendaron dónde comer — nada de restaurantes turísticos sin personalidad — y la noche que salimos nos dijeron exactamente adónde ir y a qué hora. Nadie terminó en un lugar vacío ni gastó de más. El viaje fue excelente y los cuatro ya estamos planeando volver el próximo año. Increíble la ciudad."</p>
-        <div class="t-autor">
-          <strong>Sebastián Mora</strong>
-          <span>Chile · Grupo de amigos</span>
-        </div>
-      </div>
-
-      <div class="testimonio-card">
-        <div class="t-stars">⭐⭐⭐⭐⭐</div>
-        <p class="t-texto">"Viajar con tres niños pequeños es complicado y yo necesitaba que alguien me dijera 'tranquila, esto está resuelto'. Encontré CEL buscando en TikTok y lo primero que me llamó la atención fue que eran chilenos — me entendieron de inmediato lo que necesitaba. Me preguntaron las edades de los niños, si alguno tenía miedo al agua, si teníamos bebé. El itinerario que armaron tenía actividades para los niños y también momentos para que nosotros como pareja pudiéramos descansar un poco. Los paseos eran bien pensados, sin apuro, con pausas. Mi esposo era escéptico de pagar por una agencia, pero al final me dijo que había valido cada peso. Volvimos todos felices y sin el estrés típico de organizar todo solos."</p>
-        <div class="t-autor">
-          <strong>Claudia Fuentes</strong>
-          <span>Chile · Familia con niños</span>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</div>
+<!-- PRUEBA SOCIAL: vuelve en Fase 3 con reseñas reales -->
 
 <!-- ═══ ISLAS DEL ROSARIO ═══ -->
 <div id="islas">
@@ -935,7 +858,7 @@
           <svg viewBox="0 0 24 24"><polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"/><line x1="8" y1="2" x2="8" y2="18"/><line x1="16" y1="6" x2="16" y2="22"/></svg>
         </div>
         <h3>Armamos tu propuesta</h3>
-        <p>En menos de 24h te enviamos itinerario personalizado con precios en CLP.</p>
+        <p>En menos de 24h te enviamos itinerario personalizado con precios en COP y su referencia en CLP.</p>
       </div>
 
       <!-- PASO 3 -->
@@ -971,7 +894,7 @@
   <div class="faq-inner">
     <p class="section-label" style="text-align:center">Preguntas frecuentes</p>
     <h2 class="section-title" style="text-align:center;margin-bottom:10px;">Lo que nos preguntan<br/>antes de reservar</h2>
-    <p style="text-align:center;font-size:14px;color:var(--gray);margin-bottom:0;">¿Tienes alguna duda? <a href="https://wa.me/+56998435497" style="color:var(--teal);font-weight:600;">Escríbenos por WhatsApp →</a></p>
+    <p style="text-align:center;font-size:14px;color:var(--gray);margin-bottom:0;">¿Tienes alguna duda? <a href="https://wa.me/56961148561" style="color:var(--teal);font-weight:600;">Escríbenos por WhatsApp →</a></p>
     <div class="faq-list">
 
       <div class="faq-item">
@@ -991,7 +914,7 @@
 
       <div class="faq-item">
         <h3>¿Puedo ir con niños a los tours de playa?</h3>
-        <p>Sí, varios tours son aptos para familias con niños (Isla del Sol, Palmarito). Los tours marcados +18 son exclusivos para adultos. En el formulario indicás las edades del grupo y te recomendamos la mejor opción.</p>
+        <p>Sí, varios tours son aptos para familias con niños (Isla del Sol, Palmarito). Los tours marcados +18 son exclusivos para adultos. En el formulario indicas las edades del grupo y te recomendamos la mejor opción.</p>
       </div>
 
       <div class="faq-item">
@@ -1006,7 +929,7 @@
 
       <div class="faq-item">
         <h3>¿Hay tours privados disponibles para grupos?</h3>
-        <p>Sí. Podemos organizar experiencias 100% privadas para grupos de cualquier tamaño — lancha privada, guía exclusivo, menú especial. Indicalo en el formulario y te enviamos una propuesta a medida.</p>
+        <p>Sí. Podemos organizar experiencias 100% privadas para grupos de cualquier tamaño — lancha privada, guía exclusivo, menú especial. Indícalo en el formulario y te enviamos una propuesta a medida.</p>
       </div>
 
       <div class="faq-item">
@@ -1027,9 +950,10 @@
   <a href="https://docs.google.com/forms/d/e/1FAIpQLSd1Aj3eDeKkUrJRQvnBF7oYNsBfOj_fAtesArcWhcIye4L00A/viewform" target="_blank" class="btn-primary" style="display:inline-flex;margin:0 auto 24px;">
     Completar formulario de viaje →
   </a>
+  <p style="font-size:12px;color:var(--gray);max-width:520px;margin:0 auto 20px;">Al enviar el formulario aceptas el tratamiento de tus datos según nuestra <a href="condiciones.html#privacidad" style="color:var(--teal);">política de privacidad</a>.</p>
   <p style="font-size:14px;color:var(--gray);">
     ¿Prefieres escribirnos directo?
-    <a href="https://wa.me/+56998435497?text=Hola!%20Quiero%20información%20sobre%20tours%20en%20Cartagena%20🌴" style="color:var(--teal);font-weight:600;">WhatsApp →</a>
+    <a href="https://wa.me/56961148561?text=Hola!%20Quiero%20información%20sobre%20tours%20en%20Cartagena%20🌴" style="color:var(--teal);font-weight:600;">WhatsApp →</a>
   </p>
 </div>
 
@@ -1047,7 +971,7 @@
         <a href="https://www.tiktok.com/@cartagena.experie" target="_blank" class="social-btn" aria-label="TikTok">
           <svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.76a4.85 4.85 0 01-1.01-.07z"/></svg>
         </a>
-        <a href="https://wa.me/+56998435497" target="_blank" class="social-btn" aria-label="WhatsApp">
+        <a href="https://wa.me/56961148561" target="_blank" class="social-btn" aria-label="WhatsApp">
           <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.278 7.044L.786 23.214l4.368-1.143C6.923 23.319 9.388 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.394 0-4.636-.72-6.507-1.963l-.466-.277-2.593.679.693-2.527-.303-.492C1.639 15.9 1 14.024 1 12 1 5.925 5.925 1 12 1s11 4.925 11 11-4.925 11-11 11z"/></svg>
         </a>
       </div>
@@ -1061,10 +985,15 @@
     </div>
     <div class="footer-links">
       <h4>Contacto</h4>
-      <a href="https://wa.me/+56998435497">WhatsApp</a>
+      <a href="https://wa.me/56961148561">WhatsApp</a>
       <a href="https://www.instagram.com/cartagenaexperiencelab" target="_blank">Instagram</a>
       <a href="https://www.tiktok.com/@cartagena.experie" target="_blank">TikTok</a>
       <a href="https://docs.google.com/forms/d/e/1FAIpQLSd1Aj3eDeKkUrJRQvnBF7oYNsBfOj_fAtesArcWhcIye4L00A/viewform" target="_blank">Formulario de viaje</a>
+    </div>
+    <div class="footer-links">
+      <h4>Legal</h4>
+      <a href="condiciones.html">Condiciones de la reserva</a>
+      <a href="condiciones.html#privacidad">Política de privacidad</a>
     </div>
   </div>
   <div class="footer-bottom">
@@ -1074,7 +1003,7 @@
 
 
 <!-- ═══ WHATSAPP FLOAT ═══ -->
-<a href="https://wa.me/+56998435497?text=Hola!%20Quiero%20información%20sobre%20tours%20en%20Cartagena%20🌴" class="wa-float" target="_blank" aria-label="WhatsApp">
+<a href="https://wa.me/56961148561?text=Hola!%20Quiero%20información%20sobre%20tours%20en%20Cartagena%20🌴" class="wa-float" target="_blank" aria-label="WhatsApp">
   <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.625.846 5.059 2.278 7.044L.786 23.214l4.368-1.143C6.923 23.319 9.388 24 12 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-2.394 0-4.636-.72-6.507-1.963l-.466-.277-2.593.679.693-2.527-.303-.492C1.639 15.9 1 14.024 1 12 1 5.925 5.925 1 12 1s11 4.925 11 11-4.925 11-11 11z"/></svg>
 </a>
 
@@ -1141,14 +1070,6 @@ window.addEventListener('resize', () => {
   });
 });
 
-// ── DESCUENTO FORM ──
-function abrirFormDescuento() {
-  const nombre = document.getElementById('d-nombre').value.trim();
-  const wa = document.getElementById('d-wa').value.trim();
-  if (!nombre || !wa) { alert('Por favor completa tu nombre y WhatsApp.'); return; }
-  const msg = encodeURIComponent('Hola! Soy ' + nombre + ' (' + wa + '). Vi la landing de CEL y quiero recibir mi descuento especial para mi viaje a Cartagena 🌴');
-  window.open('https://wa.me/+56998435497?text=' + msg, '_blank');
-}
 </script>
 
 
